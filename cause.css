@@ -7,15 +7,47 @@
     cursor: none;
 }
 
+
 body {
-    min-height: 100vh;
-    background: linear-gradient(-45deg, #ffe6e6, #e6e6ff, #ffebf5);
-    background-size: 400% 400%;
-    animation: gradientBG 15s ease infinite;
-    font-family: 'Quicksand', sans-serif;
-    overflow-x: hidden;
-    padding: 2rem;
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(255, 245, 250, 0.275), rgba(255, 245, 250, 0.274)),
+      url('./cause.jpeg') center center / cover no-repeat fixed;
+    font-family:'Quicksand',sans-serif;
+    overflow-x:hidden;
+    padding:2rem;
 }
+/* .container{
+    max-width:1100px;
+    width:min(95%,1100px);
+    margin:0 auto;
+    background:rgba(255,255,255,0.55);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius:24px;
+    padding:2rem;
+} */
+@media (max-width:768px){
+ body{
+   padding:1rem;
+   background-attachment:scroll;
+   background-position:center top;
+ }
+ .container{
+   width:100%;
+   padding:1.2rem;
+   border-radius:18px;
+ }
+ .reason-card{
+   margin:1rem 0;
+   padding:1.2rem;
+ }
+ img{
+   max-width:100%;
+   height:auto;
+ }
+}
+
 
 .custom-cursor {
     width: 30px;
@@ -51,7 +83,7 @@ h1 {
 }
 
 .reason-card {
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.422);
     border-radius: 20px;
     padding: 2rem;
     margin: 1.5rem;
